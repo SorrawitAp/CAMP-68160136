@@ -1,116 +1,120 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     <title>Document</title>
+    <link rel="stylesheet" href="assets/mystyle.css" />
 </head>
+
 <body>
-    <h1 style="color: #168eff;">Workshop #HTML-FORM</h1>
+    <h1>Workshop #HTML-FORM</h1>
     <form>
-         <table>
-             <tr>
-                <td>
+        <table>
+            <tr>
+                <td class="col">
                     ชื่อ
                 </td>
-                <td>
+                <td class="col2">
                     <input type="text" name="fname" />
                 </td>
             </tr>
             <tr>
-                <td>
+                <td class="col">
                     สกุล
                 </td>
-                <td>
+                <td class="col2">
                     <input type="text" name="lname" />
                 </td>
             </tr>
             <tr>
-                <td>
+                <td class="col">
                     วัน/เดือน/ปีเกิด
                 </td>
-                <td>
+                <td class="col2">
                     <input type="date" name="bod" />
                 </td>
             </tr>
             <tr>
-                <td>
+                <td class="col">
                     อายุ
                 </td>
-                <td>
+                <td class="col2">
                     <input type="number" name="age" />
                 </td>
             </tr>
             <tr>
-                <td>
+                <td class="col">
                     เพศ
                 </td>
                 <td>
                     <input type="radio" id="radio-m" value="m" name="gender" />
-                    <label for="radio-m">ชาย</label>
+                    <label for="radio-m" class="col2">ชาย</label>
                     <input type="radio" id="radio-f" value="f" name="gender" />
-                    <label for="radio-f">หญิง</label>
+                    <label for="radio-f" class="col2">หญิง</label>
                 </td>
             </tr>
             <tr>
-                <td>
+                <td class="col">
                     รูป
                 </td>
-                <td>
+                <td class="col2">
                     <input type="file" name="picture" />
                 </td>
             </tr>
             <tr>
-                <td>
+                <td class="col">
                     ที่อยู่
                 </td>
-                <td>
+                <td class="col2">
                     <textarea rows="5"></textarea>
                 </td>
             </tr>
             <tr>
-                <td>
+                <td class="col">
                     สีที่ชอบ
                 </td>
                 <td>
-                    <select>
-                        <option>สีแดง</option>
-                        <option>สีน้ำเงิน</option>
-                        <option>สีเหลือง</option>
-                        <option>สีเขียว</option>
+                    <select class="col2">
+                        <option class="col2">สีแดง</option>
+                        <option class="col2">สีน้ำเงิน</option>
+                        <option class="col2">สีเหลือง</option>
+                        <option class="col2">สีเขียว</option>
                     </select>
                 </td>
             </tr>
             <tr>
-                <td>
+                <td class="col">
                     แนวเพลงที่ชอบ
                 </td>
                 <td>
                     <input type="radio" id="radio-s1" value="s1" name="song" />
-                    <label for="radio-s1">เพื่อชีวิต</label>
+                    <label for="radio-s1" class="col2">เพื่อชีวิต</label>
                     <input type="radio" id="radio-s2" value="s2" name="song" />
-                    <label for="radio-s2">ลูกทุ่ง</label>
+                    <label for="radio-s2" class="col2">ลูกทุ่ง</label>
                     <input type="radio" id="radio-s3" value="s3" name="song" />
-                    <label for="radio-s3">อื่นๆ</label>
+                    <label for="radio-s3" class="col2">อื่นๆ</label>
                 </td>
             </tr>
             <tr>
                 <td colspan="2">
                     <input type="checkbox" id="checkbox-1" name="consent" />
-                    <label for="checkbox-1">ยินยอมให้เก็บข้อมูล</label>
+                    <label for="checkbox-1" class="col2">ยินยอมให้เก็บข้อมูล</label>
                 </td>
             </tr>
 
             <tr>
-                <td>
+                <td class="col2">
                     <input type="reset">
                 </td>
-                <td>
+                <td class="col2">
                     <input type="Submit">
                 </td>
             </tr>
-         </table>
+        </table>
 
     </form>
 </body>
+
 </html>
