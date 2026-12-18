@@ -6,23 +6,111 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>My Profile</h1>
-    <p>ID : 68160136</p>
-    <p>Name : Sorrawit Tharasubsiri</p>
+    <h1 style="color: #168eff;">Workshop #HTML-FORM</h1>
+    <form>
+         <table>
+             <tr>
+                <td>
+                    ชื่อ
+                </td>
+                <td>
+                    <input type="text" name="fname" />
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    สกุล
+                </td>
+                <td>
+                    <input type="text" name="lname" />
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    วัน/เดือน/ปีเกิด
+                </td>
+                <td>
+                    <input type="date" name="bod" />
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    อายุ
+                </td>
+                <td>
+                    <input type="number" name="age" />
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    เพศ
+                </td>
+                <td>
+                    <input type="radio" id="radio-m" value="m" name="gender" />
+                    <label for="radio-m">ชาย</label>
+                    <input type="radio" id="radio-f" value="f" name="gender" />
+                    <label for="radio-f">หญิง</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    รูป
+                </td>
+                <td>
+                    <input type="file" name="picture" />
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    ที่อยู่
+                </td>
+                <td>
+                    <textarea rows="5"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    สีที่ชอบ
+                </td>
+                <td>
+                    <select>
+                        <option>สีแดง</option>
+                        <option>สีน้ำเงิน</option>
+                        <option>สีเหลือง</option>
+                        <option>สีเขียว</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    แนวเพลงที่ชอบ
+                </td>
+                <td>
+                    <input type="radio" id="radio-s1" value="s1" name="song" />
+                    <label for="radio-s1">เพื่อชีวิต</label>
+                    <input type="radio" id="radio-s2" value="s2" name="song" />
+                    <label for="radio-s2">ลูกทุ่ง</label>
+                    <input type="radio" id="radio-s3" value="s3" name="song" />
+                    <label for="radio-s3">อื่นๆ</label>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="checkbox" id="checkbox-1" name="consent" />
+                    <label for="checkbox-1">ยินยอมให้เก็บข้อมูล</label>
+                </td>
+            </tr>
 
-    <p>My Hobby</p>
-    <ul>
-        <li>Play Game</li>
-        <li>Eating</li>
-        <li>Sleeping</li>
-    </ul>
-    <p>My Skill</p>
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>Java</li>
-        <li>Lua</li>
-        <li>Python</li>
-    </ul>
+            <tr>
+                <td>
+                    <input type="reset">
+                </td>
+                <td>
+                    <input type="Submit">
+                </td>
+            </tr>
+         </table>
+
+    </form>
 </body>
 </html>
