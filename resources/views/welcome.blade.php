@@ -121,6 +121,10 @@
             </div>
             <div class="col-2"></div>
         </div>
+        <script>
+            console.log("1",""+1+0)
+            console.log("2",""-1+0)
+        </script>
     </div>
 </body>
 
